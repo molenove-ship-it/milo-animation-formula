@@ -1,0 +1,6 @@
+SCENE-LOCKED MILO FORMULA
+LOCK (verbatim every scene): Milo, small orange tabby, round face, big amber eyes, white chest patch, kinked short tail, tiny red scarf; 3D fur, same proportions.
+TEMPLATE: [LOCK]+[ACTION]+[CAMERA]+[LIGHT]+[SOUND], 24fps 16:9 cinematic shallow depth. NEG: extra cats, fur change, text, warped paws.
+SCENES: 1 Rainy street: Milo under awning, dolly-in, cold blue rain. 2 Alley puddle: low angle, reflection. 3 The lantern: close-up, Milo finds paper lantern, hum starts. 4 Lighting it: warm glow spreads, rain eases. 5 Home: wide shot, Milo carries glowing lantern, rain stops.
+SOUND: rain -18 LUFS all scenes; lantern hum 220Hz sine from scene 3, never stops; piano 72 BPM same motif; no dialogue, soft meows only.
+TOOLS: Midjourney v6 char sheet --cref seed 42 -> Kling 2.1, 5s clips, motion 5 -> Topaz 4K -> DaVinci: teal shadows / amber highlights, 'Rain Glow' LUT. QC: freeze-frame vs char sheet; drift = re-roll that shot same seed, never change the lock.
